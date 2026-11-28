@@ -90,4 +90,4 @@ Your browser opens at http://localhost:8501.
 
 ## Live Dashboard
 
-[Click here to view the Live Dashboard](https://bangladesh-air-quality-alert.streamlit.app/)
+[Bangladesh Air Quality Prediction and Health Alert System ](https://bangladesh-air-quality-alert.streamlit.app/)
