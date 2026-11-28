@@ -88,6 +88,6 @@ Your browser opens at http://localhost:8501.
 - **No leakage:** chronological split (train 2022–2023, validation Jan–Jun 2024, test Jul–Dec 2024); inputs
   use only past and present hours.
 
-- ## Live Dashboard
+## Live Dashboard
 
 [Click here to view the Live Dashboard](https://bangladesh-air-quality-alert.streamlit.app/)
