@@ -1,0 +1,17 @@
+station,unhealthy_day_share,data_gap_share,unhealthy_day_share_scaled,data_gap_share_scaled,priority,selected_by_GA
+Gazipur,0.755,0.291,1.0,0.488,0.744,True
+Narayanganj,0.696,0.268,0.839,0.416,0.628,True
+Rangpur,0.707,0.232,0.87,0.307,0.588,True
+Barishal,0.432,0.454,0.113,0.992,0.553,True
+Sylhet,0.418,0.456,0.072,1.0,0.536,True
+CDA,0.426,0.438,0.095,0.942,0.519,False
+Rajshahi,0.673,0.197,0.776,0.198,0.487,False
+Mymensingh,0.694,0.133,0.833,0.0,0.417,False
+Khulna,0.508,0.285,0.32,0.47,0.395,False
+BARC,0.634,0.171,0.667,0.117,0.392,False
+Darussalam,0.658,0.136,0.735,0.009,0.372,False
+TV Station,0.391,0.363,0.0,0.712,0.356,False
+Savar,0.634,0.135,0.669,0.007,0.338,False
+Cumilla,0.442,0.282,0.14,0.459,0.3,False
+DoE,0.497,0.223,0.291,0.279,0.285,False
+Narsingdi,0.478,0.23,0.24,0.301,0.27,False

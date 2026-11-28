@@ -1,0 +1,49 @@
+observed,predicted,previous action,Q no alert,Q sensitive,Q everyone,chosen action
+Good/Mod,Good/Mod,No alert,6.17,4.3,4.06,No alert
+Good/Mod,Good/Mod,Sensitive,5.96,4.99,4.31,No alert
+Good/Mod,Good/Mod,Everyone,5.37,5.68,4.89,Sensitive
+Good/Mod,USG,No alert,4.83,6.13,5.02,Sensitive
+Good/Mod,USG,Sensitive,4.58,6.78,4.72,Sensitive
+Good/Mod,USG,Everyone,5.28,7.11,5.13,Sensitive
+Good/Mod,Unhealthy,No alert,0.48,3.37,8.06,Everyone
+Good/Mod,Unhealthy,Sensitive,0.18,2.86,7.96,Everyone
+Good/Mod,Unhealthy,Everyone,0.05,3.05,8.34,Everyone
+Good/Mod,V.Unh/Haz,No alert,0.0,0.0,0.0,Everyone
+Good/Mod,V.Unh/Haz,Sensitive,0.0,0.0,0.0,Everyone
+Good/Mod,V.Unh/Haz,Everyone,0.0,0.0,0.0,Everyone
+USG,Good/Mod,No alert,7.91,4.48,3.23,No alert
+USG,Good/Mod,Sensitive,6.06,7.08,4.72,Sensitive
+USG,Good/Mod,Everyone,5.16,5.81,5.3,Sensitive
+USG,USG,No alert,4.7,6.23,5.04,Sensitive
+USG,USG,Sensitive,3.84,6.54,5.67,Sensitive
+USG,USG,Everyone,4.4,6.87,5.53,Sensitive
+USG,Unhealthy,No alert,5.43,7.31,13.21,Everyone
+USG,Unhealthy,Sensitive,4.05,7.8,10.41,Everyone
+USG,Unhealthy,Everyone,4.74,6.71,9.24,Everyone
+USG,V.Unh/Haz,No alert,0.0,0.0,0.0,Everyone
+USG,V.Unh/Haz,Sensitive,0.0,0.0,0.0,Everyone
+USG,V.Unh/Haz,Everyone,0.0,0.0,0.0,Everyone
+Unhealthy,Good/Mod,No alert,0.44,3.32,7.7,Everyone
+Unhealthy,Good/Mod,Sensitive,-0.25,2.74,8.49,Everyone
+Unhealthy,Good/Mod,Everyone,0.06,3.01,8.51,Everyone
+Unhealthy,USG,No alert,5.33,4.87,7.28,Everyone
+Unhealthy,USG,Sensitive,4.96,7.49,5.99,Sensitive
+Unhealthy,USG,Everyone,4.0,6.23,6.35,Everyone
+Unhealthy,Unhealthy,No alert,4.71,7.13,11.59,Everyone
+Unhealthy,Unhealthy,Sensitive,4.37,6.76,9.84,Everyone
+Unhealthy,Unhealthy,Everyone,3.94,6.1,12.1,Everyone
+Unhealthy,V.Unh/Haz,No alert,7.33,8.47,15.3,Everyone
+Unhealthy,V.Unh/Haz,Sensitive,6.05,8.89,14.89,Everyone
+Unhealthy,V.Unh/Haz,Everyone,5.82,8.45,14.59,Everyone
+V.Unh/Haz,Good/Mod,No alert,0.0,0.0,0.0,No alert
+V.Unh/Haz,Good/Mod,Sensitive,0.0,0.0,0.0,No alert
+V.Unh/Haz,Good/Mod,Everyone,0.0,0.0,0.0,No alert
+V.Unh/Haz,USG,No alert,0.0,0.0,0.0,Sensitive
+V.Unh/Haz,USG,Sensitive,0.0,0.0,0.0,Sensitive
+V.Unh/Haz,USG,Everyone,0.0,0.0,0.0,Sensitive
+V.Unh/Haz,Unhealthy,No alert,6.92,6.22,5.53,No alert
+V.Unh/Haz,Unhealthy,Sensitive,5.57,8.67,13.49,Everyone
+V.Unh/Haz,Unhealthy,Everyone,4.39,6.29,13.53,Everyone
+V.Unh/Haz,V.Unh/Haz,No alert,7.2,9.26,15.74,Everyone
+V.Unh/Haz,V.Unh/Haz,Sensitive,6.28,9.48,15.46,Everyone
+V.Unh/Haz,V.Unh/Haz,Everyone,6.58,9.78,15.16,Everyone

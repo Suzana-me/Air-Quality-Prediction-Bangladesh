@@ -1,0 +1,5 @@
+policy,average reward,missed alert %,false alarm %,decisions
+Never alert,-2.84,100.0,0.0,1403
+Rule: observed last 24h,0.9,17.37,20.7,1403
+Rule: predicted next 24h,1.0,10.81,29.63,1403
+Q-learning agent,0.98,10.28,32.9,1403

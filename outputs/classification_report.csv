@@ -1,0 +1,10 @@
+,precision,recall,f1-score,support
+Good,0.0,0.0,0.0,196.0
+Moderate,0.826,0.739,0.78,9871.0
+Unhealthy for Sensitive Groups,0.465,0.54,0.5,5515.0
+Unhealthy,0.672,0.708,0.69,8909.0
+Very Unhealthy,0.718,0.739,0.728,5724.0
+Hazardous,0.579,0.407,0.478,982.0
+accuracy,0.68,0.68,0.68,0.68
+macro avg,0.543,0.522,0.529,31197.0
+weighted avg,0.685,0.68,0.681,31197.0

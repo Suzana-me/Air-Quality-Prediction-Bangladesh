@@ -1,0 +1,27 @@
+rule,reason,effect
+Use only 2022-2024 files,2012-2021 file has broken or missing dates,file excluded
+Match columns by name,column order differs between files,no values changed
+TV Center 2023: RS -> SR,unit row shows solar radiation stored in RS,5951 values moved
+Remove rows without a date,"unit rows, blank rows and 31 summary rows (Phase 2.3)",322 rows removed
+Standardise station names,spelling differences only; no stations merged,5 names changed
+so2 outside 0 to no limit,physically impossible,50 values set to missing (original kept)
+no outside 0 to no limit,physically impossible,507 values set to missing (original kept)
+no2 outside 0 to no limit,physically impossible,3834 values set to missing (original kept)
+nox outside 0 to no limit,physically impossible,518 values set to missing (original kept)
+co outside 0 to no limit,physically impossible,101 values set to missing (original kept)
+o3 outside 0 to no limit,physically impossible,433 values set to missing (original kept)
+pm25 outside 0 to no limit,physically impossible,92 values set to missing (original kept)
+pm10 outside 0 to no limit,physically impossible,234 values set to missing (original kept)
+humidity outside 0 to 100,physically impossible,2514 values set to missing (original kept)
+temperature outside 0 to 50,physically impossible,11507 values set to missing (original kept)
+pressure outside 870 to 1085,physically impossible,29336 values set to missing (original kept)
+solar_rad outside 0 to 1400,physically impossible,2484 values set to missing (original kept)
+rain outside 0 to no limit,physically impossible,1 values set to missing (original kept)
+PM2.5 flag: value_985,instrument problem (Phase 2.6-2.7),"3299 values flagged, not deleted"
+PM2.5 flag: above_1000,instrument problem (Phase 2.6-2.7),"1 values flagged, not deleted"
+PM2.5 flag: stuck_24h_or_more,instrument problem (Phase 2.6-2.7),"2081 values flagged, not deleted"
+PM2.5 flag: pm25_higher_than_pm10,instrument problem (Phase 2.6-2.7),"17574 values flagged, not deleted"
+PM10 flag: value_985,instrument problem (Phase 2.6-2.7),"1173 values flagged, not deleted"
+PM10 flag: above_1000,instrument problem (Phase 2.6-2.7),"36 values flagged, not deleted"
+PM10 flag: stuck_24h_or_more,instrument problem (Phase 2.6-2.7),"1940 values flagged, not deleted"
+PM10 flag: pm10_lower_than_pm25,instrument problem (Phase 2.6-2.7),"17574 values flagged, not deleted"

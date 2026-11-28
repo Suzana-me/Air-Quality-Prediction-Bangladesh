@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2
+Baseline (last 24h average),19.21,29.696,0.774
+Linear Regression,17.766,27.074,0.812
+Random Forest,17.611,26.824,0.816
